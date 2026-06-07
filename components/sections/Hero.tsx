@@ -22,12 +22,6 @@ const techStack = [
   "Figma",
 ]
 
-const stats = [
-  { value: "50+", label: "Projects shipped" },
-  { value: "4yr", label: "Building products" },
-  { value: "20+", label: "Happy clients" },
-]
-
 const easing = [0.16, 1, 0.3, 1] as const
 
 function handleScrollTo(href: string) {
@@ -179,24 +173,6 @@ export function Hero() {
               </a>
             </motion.div>
 
-            {/* Stats */}
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.9, ease: easing }}
-              className="flex items-center gap-8 pt-6 border-t border-border/60 mt-2"
-            >
-              {stats.map((stat) => (
-                <div key={stat.label} className="flex flex-col">
-                  <span className="text-2xl md:text-3xl font-display font-semibold text-text">
-                    {stat.value}
-                  </span>
-                  <span className="text-xs font-mono uppercase tracking-[0.15em] text-text-muted mt-1">
-                    {stat.label}
-                  </span>
-                </div>
-              ))}
-            </motion.div>
           </div>
 
           {/* Right: 3D portrait card */}
